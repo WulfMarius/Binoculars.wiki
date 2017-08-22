@@ -33,3 +33,6 @@ This acts liks a toggle, so you don't need to hold the button the whole time.
 To revert to normal view, press the "Aim" Button again.
 
 While the Binoculars are used, character movement is prohibited.
+
+## Installation
+See [[Installation]]
