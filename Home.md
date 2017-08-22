@@ -2,7 +2,7 @@
 
 ![Binoculars In Use](https://github.com/WulfMarius/Binoculars/blob/master/Images/binoculars-in-use.jpg)
 
-This mod adds fully functional binoculars.
+This mod adds fully functional Binoculars.
 
 ## Finding Binoculars
 
