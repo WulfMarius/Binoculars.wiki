@@ -16,7 +16,7 @@ Using this mod requires the [ModLoader](https://github.com/zeobviouslyfakeacc/Mo
 
 This mod uses other infrastructure mods for proper integration. These need to be installed as well.
 - AssetLoader, [version 1.0.0](https://github.com/WulfMarius/AssetLoader/releases/tag/1.0.0)
-- ModComponent, [version 1.0.1](https://github.com/WulfMarius/ModComponent/releases/tag/1.0.1) (both DLLs!)
+- ModComponent, [version 1.0.2](https://github.com/WulfMarius/ModComponent/releases/tag/1.0.2) (both DLLs!)
 
 ### DeveloperConsole
 If you want / need to spawn Binoculars manually, you will also want [DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console), but this is not a strict requirement.
