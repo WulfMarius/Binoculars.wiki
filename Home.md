@@ -28,7 +28,7 @@ While they're equipped you will see them infront of you.
 ![Binoculars Equipped](https://github.com/WulfMarius/Binoculars/blob/master/Images/binoculars-equipped-small.jpg)
 
 To actually magnify your view, press the "Aim" Button (the default is Right Mouse Button, but this will respect your current key bindings).
-This acts liks a toggle, so you don't need to hold the button the whole time.
+This acts like a toggle, so you don't need to hold the button the whole time.
 
 To revert to normal view, press the "Aim" Button again.
 
