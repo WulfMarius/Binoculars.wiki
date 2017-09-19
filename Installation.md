@@ -8,9 +8,12 @@ Both are required!
 
 The current version of both files can always be found under [Releases](https://github.com/WulfMarius/Binoculars/releases/latest)
 
-# ModLoader
+# Mod Loader
 
-Using this mod requires the [ModLoader](https://github.com/zeobviouslyfakeacc/ModLoaderInstaller) (or a similar tool) for injection into the game. Install it according to its instructions before installing this mod.
+Using this mod requires the [Mod Loader](https://github.com/zeobviouslyfakeacc/ModLoaderInstaller) for injection into the game. Install it according to its instructions before installing this mod.
+
+> ### Note:
+> If you need help with this step, try this [tutorial](https://github.com/WulfMarius/ModComponent/wiki/Installing-Mod-Loader)
 
 # Prerequisites
 
