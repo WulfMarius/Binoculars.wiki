@@ -26,7 +26,7 @@ If you want / need to spawn Binoculars manually, you will also want [DeveloperCo
 
 # Installation
 
-Copy "Binoculars.dll" and "binoculars.unity3d" into the "mods" folder (if you're using ModLoader).
+Copy "Binoculars.dll" and "binoculars.unity3d" into the "mods" folder.
 
 When done, your "mods" folder should contain
 - AssetLoader.dll
