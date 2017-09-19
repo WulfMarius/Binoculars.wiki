@@ -31,3 +31,7 @@ When done, your "mods" folder should contain
 - Binoculars.dll
 - ModComponentAPI.dll
 - ModComponentWrapper.dll
+
+
+> ### Note:
+> If you need more help finding the right files and folders to copy them to, try this [tutorial](https://github.com/WulfMarius/ModComponent/wiki/Installing-a-Mod).
