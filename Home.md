@@ -9,9 +9,9 @@ This mod adds fully functional Binoculars.
 Starting with version 1.0.1 of this mod, Binoculars will appear naturally in the world.
 
 There's a chance to find them in locked safes, but they are about as rare as the Expedition Parka.
-There's also a guaranteed spawn in Trapper's Homestead.
+There's a guaranteed spawn in Trapper's Homestead and additional very likely spawns in Coastal Highway, Timberwolf Mountain, and Pleasant Valley.
 
-If you already looted all those places in your current Sandbox game, Binoculars may not be found naturally and will have to be added manually.
+If you already looted all those places in your Sandbox game, Binoculars may not be found naturally and will have to be added manually.
 
 ## Adding Binoculars
 
