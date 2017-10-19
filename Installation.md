@@ -23,8 +23,8 @@ Install it according to its instructions before installing this mod.
 > If you are installing "Binoculars-with-dependencies" you don't need to install these prerequistes and can skip this step.
 
 This mod uses other infrastructure mods for proper integration. These need to be installed as well.
-- AssetLoader, [version 1.0.2](https://github.com/WulfMarius/AssetLoader/releases/tag/1.0.3)
-- ModComponent, [version 1.1.0](https://github.com/WulfMarius/ModComponent/releases/tag/1.2.1)
+- AssetLoader, [version 1.0.3](https://github.com/WulfMarius/AssetLoader/releases/tag/1.0.3)
+- ModComponent, [version 1.2.1](https://github.com/WulfMarius/ModComponent/releases/tag/1.2.1)
 
 ### DeveloperConsole
 If you want / need to spawn Binoculars manually, you will also want [DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console), but this is not a strict requirement.
